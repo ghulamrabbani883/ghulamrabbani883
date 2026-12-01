@@ -62,7 +62,7 @@ A multi-agent research assistant that coordinates specialized AI agents to resea
 
 **Stack:** Python · LangGraph · FastAPI · Streamlit · Gemini · Tavily · Pydantic
 
-**Live Demo:** [AgentFlow](https://agentflow-xlvwf6hd6f4nvzhsonsmbc8.streamlit.app/)
+**Live Demo:** [AgentFlow](https://ghulamrabbani.vercel.app/)
 
 **GitHub:** [View Repository](https://github.com/ghulamrabbani883/agentflow)
 
