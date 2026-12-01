@@ -1,120 +1,173 @@
 # Hi, I'm Ghulam Rabbani 👋
 
-### Full-Stack Software Engineer | TypeScript · React · Node.js · PostgreSQL
+### Software Engineer | Generative AI & LLM Applications | Full-Stack & Backend Systems
 
-I’m a full-stack software engineer with 3+ years of experience building and shipping production web applications.
+I'm a Software Engineer with **3.4+ years of experience** building production web applications, backend services, APIs, and scalable systems.
 
-I enjoy owning features end-to-end — from understanding a product requirement and designing the data model, to building APIs and frontend experiences, deploying services, and debugging production issues.
+My core experience is in **TypeScript, React, Node.js, PostgreSQL, Redis, and backend architecture**. More recently, I've been expanding into Generative AI, building practical applications using LLMs, RAG pipelines, vector databases, and multi-agent workflows.
 
-My strongest areas are **TypeScript, React, Node.js, PostgreSQL, Redis, background jobs, API design, performance optimization, Docker, Kubernetes, and CI/CD**.
+I enjoy working across the entire engineering lifecycle — from system design and database architecture to API development, AI integration, deployment, and production debugging.
 
 ---
 
 ## 🚀 What I Build
 
-- Full-stack web applications and internal products
-- Scalable REST APIs with Node.js and TypeScript
-- PostgreSQL data models, queries, indexes, and transactional workflows
-- Redis-backed caching and background processing with **BullMQ**
-- Authentication, authorization, and role-based access control
-- React / Next.js applications with reusable component systems
-- Dockerized services and production deployment workflows
-- CI/CD pipelines with **GitHub Actions**
-- Real-time applications and integrations such as video consultation
+- Full-stack applications and production-ready web platforms
+- Backend services and scalable REST APIs
+- AI-powered applications using LLMs and Generative AI
+- Retrieval-Augmented Generation (RAG) systems
+- Multi-agent AI workflows using LangGraph
+- MCP servers, clients, and AI tool integrations
+- Document intelligence and semantic search applications
+- Asynchronous processing using Redis and BullMQ
+- Containerized applications and CI/CD pipelines
 
 ---
 
-## 🛠️ Tech Stack
+## 🧠 AI & LLM Engineering
 
-### Languages
-`TypeScript` `JavaScript` `Python`
+I'm particularly interested in building reliable AI-powered applications that solve real engineering and product problems.
 
-### Frontend
-`React.js` `Next.js` `Redux Toolkit` `TailwindCSS` `HTML5` `CSS3`
+**Areas I'm working with:**
 
-### Backend
-`Node.js` `Express.js` `REST APIs` `Authentication` `RBAC`
+- Generative AI and LLM integration
+- Prompt engineering and structured outputs
+- Retrieval-Augmented Generation (RAG)
+- Advanced document retrieval and semantic search
+- Embeddings and vector databases
+- LangChain and LangGraph
+- Multi-agent systems and workflow orchestration
+- Model Context Protocol (MCP)
+- AI tool calling and integrations
+- LLM reliability, evaluation, and hallucination prevention
+- AI security and controlled tool execution
 
-### Databases & Async Processing
-`PostgreSQL` `MongoDB` `MySQL` `Redis` `BullMQ`
-
-### Cloud & Infrastructure
-`AWS` `Docker` `Kubernetes` `GitHub Actions` `CI/CD` `Vercel` `Cloudflare`
-
-### Engineering
-`API Design` `Database Design` `Performance Optimization` `Modular Architecture` `Background Jobs`
-
-### Tools
-`Git` `GitHub` `Postman`
+**Technologies:** Python · FastAPI · LangChain · LangGraph · Gemini · ChromaDB · Sentence Transformers · Pydantic
 
 ---
 
-## 💻 Selected Work
+## 💻 Selected Projects
+
+### 🤖 AgentFlow – Multi-Agent AI Research Assistant
+
+A multi-agent research assistant that coordinates specialized AI agents to research topics, analyze findings, generate reports, and review the final output.
+
+**Highlights**
+- Designed a multi-agent architecture using LangGraph.
+- Implemented Researcher, Analyst, Writer, and Reviewer agents.
+- Built shared workflow state and conditional routing between agents.
+- Implemented a reviewer-to-writer feedback and revision loop.
+- Integrated Gemini for LLM tasks and Tavily for web research.
+- Built a Streamlit interface with research progress, findings, and downloadable Markdown reports.
+
+**Stack:** Python · LangGraph · FastAPI · Streamlit · Gemini · Tavily · Pydantic
+
+**Live Demo:** [AgentFlow](https://agentflow-xlvwf6hd6f4nvzhsonsmbc8.streamlit.app/)
+
+**GitHub:** [View Repository](https://github.com/ghulamrabbani883/agentflow)
+
+---
+
+### 📚 DocuMind – RAG-Based Document Q&A Assistant
+
+An AI-powered document assistant that allows users to upload PDF, DOCX, and TXT files and ask questions about their content using natural language.
+
+**Highlights**
+- Built an end-to-end RAG pipeline for document ingestion and retrieval.
+- Implemented text extraction, recursive chunking, and document indexing.
+- Generated embeddings using Sentence Transformers.
+- Integrated ChromaDB for persistent vector storage and semantic retrieval.
+- Used Gemini to generate context-aware answers grounded in retrieved documents.
+- Implemented source citations with filenames and page references.
+- Added safeguards to avoid generating answers when relevant information is unavailable.
+- Verified the chat API with 55 passing tests.
+
+**Stack:** Python · FastAPI · React · TypeScript · LangChain · Sentence Transformers · ChromaDB · Gemini
+
+**Portfolio:** [DocuMind](https://ghulamrabbani.vercel.app/)
+
+**GitHub:** [View Repository](https://github.com/ghulamrabbani883/documind)
+
+---
+
+### 🎓 Education ERP – Education Management Platform
+
+An education management platform covering students, guardians, hostel operations, attendance, academics, and examinations.
+
+**Highlights**
+- Designed relational PostgreSQL schemas for complex business workflows.
+- Developed REST APIs using Node.js and Express.js.
+- Built reusable frontend modules using React.js.
+- Optimized database queries and indexes.
+- Implemented rule-based automation for administrative workflows.
+
+**Stack:** React.js · Node.js · Express.js · PostgreSQL · REST APIs
+
+---
 
 ### 🩺 Teleconsultation Platform
 
 A multispecialty teleconsultation platform supporting doctor-patient consultations and appointment scheduling.
 
 **Highlights**
-- Architected and shipped the platform across frontend, backend, database, and deployment layers.
-- Integrated **Jitsi Meet** for real-time video consultations.
-- Designed PostgreSQL constraints and relational workflows to prevent appointment double-booking.
-- Implemented **JWT authentication and RBAC** for doctor, patient, and admin workflows.
-- Built stateless REST APIs designed for horizontal scaling.
+- Developed frontend and backend application modules.
+- Integrated Jitsi Meet for real-time video consultations.
+- Implemented JWT authentication and role-based access control.
+- Designed PostgreSQL constraints to prevent appointment double-booking.
+- Built REST APIs for doctor, patient, and admin workflows.
 
 **Stack:** React.js · Node.js · Express.js · PostgreSQL · Jitsi Meet · JWT
 
 ---
 
-### 🎓 Education ERP
+## 🛠️ Technical Skills
 
-An education management platform covering students, guardians, hostel operations, attendance, academics, and examinations.
+### Languages
+`TypeScript` `JavaScript` `Python` `SQL`
 
-**Highlights**
-- Designed a normalized PostgreSQL schema for complex relationships.
-- Optimized queries and indexes on high-volume tables.
-- Built rule-based automation to reduce manual administrative processing.
-- Designed versioned REST APIs for long-term extensibility.
+### AI & LLM
+`Generative AI` `LLM Integration` `RAG` `LangChain` `LangGraph` `MCP` `Gemini` `ChromaDB` `Embeddings` `Semantic Search` `Prompt Engineering` `Multi-Agent Systems`
 
-**Stack:** React.js · Node.js · PostgreSQL · REST APIs
+### Frontend
+`React.js` `Next.js` `Redux Toolkit` `TailwindCSS` `Streamlit` `HTML5` `CSS3`
 
----
+### Backend & APIs
+`Node.js` `Express.js` `FastAPI` `REST APIs` `Pydantic` `SQLAlchemy`
 
-### ⚙️ Backend / Distributed Systems
+### Databases & Processing
+`PostgreSQL` `MongoDB` `MySQL` `Redis` `BullMQ` `ChromaDB`
 
-I also work with backend infrastructure and asynchronous processing:
+### Cloud & Infrastructure
+`AWS` `Docker` `Kubernetes` `GitHub Actions` `CI/CD` `Vercel` `Cloudflare`
 
-- Redis for caching and shared state
-- BullMQ for background and asynchronous jobs
-- Docker for reproducible application environments
-- Kubernetes for container orchestration
-- GitHub Actions for automated CI/CD
-- Stateless API architecture for horizontal scaling
+### Engineering
+`System Design` `API Design` `Database Optimization` `Modular Architecture` `Asynchronous Processing` `Performance Optimization` `Testing`
 
 ---
 
-## 🧠 Engineering Interests
+## ⚙️ Engineering Interests
 
-- Backend architecture
-- Distributed systems
-- Database design and performance
-- Async processing and job queues
-- API design
-- Production debugging
-- Developer tooling
-- Product engineering
-- System design
-- AI-powered applications
+- Building production-ready Generative AI applications
+- AI agents and multi-agent orchestration
+- MCP and AI tool integration
+- RAG architecture and retrieval optimization
+- Backend architecture and distributed systems
+- Database design and performance optimization
+- Scalable APIs and asynchronous processing
+- AI application security and reliability
+- Cloud-native development and infrastructure
 
 ---
 
 ## 📈 Currently Focused On
 
-- Building stronger distributed backend systems with **Node.js + TypeScript**
-- Production patterns with **Redis + BullMQ**
-- Containerized deployments with **Docker + Kubernetes**
-- CI/CD automation with **GitHub Actions**
-- Full-stack system design and scalable product architecture
+- Building practical AI applications using Python and FastAPI.
+- Exploring advanced RAG architectures and retrieval techniques.
+- Developing multi-agent systems using LangGraph.
+- Building secure MCP servers and AI tool integrations.
+- Improving LLM evaluation, observability, and reliability.
+- Strengthening backend architecture and distributed systems.
+- Deploying scalable applications using Docker and Kubernetes.
 
 ---
 
@@ -122,16 +175,15 @@ I also work with backend infrastructure and asynchronous processing:
 
 - **Portfolio:** [ghulamrabbani.vercel.app](https://ghulamrabbani.vercel.app/)
 - **LinkedIn:** [Ghulam Rabbani](https://www.linkedin.com/in/ghulamrabbani883/)
-- **Email:** [ghulamrabbani883@gmail.com](mailto:ghulamrabbani883)
+- **GitHub:** [ghulamrabbani883](https://github.com/ghulamrabbani883)
+- **Email:** [ghulamrabbani883@gmail.com](mailto:ghulamrabbani883@gmail.com)
 
 ---
 
-## 📌 For Recruiters & Founders
+## 📌 Open to Opportunities
 
-I'm interested in **full-stack, backend, product engineering, and early-stage startup opportunities** where I can take ownership of meaningful product and engineering problems.
+I'm interested in **Software Engineering, Full-Stack Development, Backend Engineering, and Generative AI application development**.
 
-I particularly enjoy environments where engineers work closely with product requirements, make architectural decisions, ship quickly, and own systems in production.
-
----
+I enjoy working on challenging engineering problems, building products end-to-end, exploring new technologies, and turning ideas into reliable production-ready applications.
 
 ### Thanks for stopping by! 🚀
